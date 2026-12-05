@@ -4,7 +4,7 @@ A small, **read-only** web viewer for the General Ledger of a **Sage 50 (Peachtr
 
 ## Why I built this
 
-We switched accounting software and had about fifteen years of accounting data sitting in Sage 50 that we couldn't open anymore. I still needed to look things up in the old books, so I built this.
+We switched accounting software and had about fifteen years of accounting data sitting in Sage 50 Quantum that we couldn't open anymore. I still needed to look things up in the old books, so I built this.
 
 ## Disclaimer
 
