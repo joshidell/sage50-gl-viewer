@@ -1,0 +1,23 @@
+# Copy to compose.yaml and edit. Secrets belong in .env (see .env.example), never in this file.
+services:
+  sage-gl:
+    build: .
+    container_name: sage-gl
+    restart: unless-stopped
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    tmpfs: [/tmp]
+    env_file: .env
+    environment:
+      DATA_DIR: /data
+      CONFIG_DIR: /config
+      PORT: "30400"
+      TLS_PORT: "30401"
+      HTTP_MODE: redirect
+    ports:
+      - "30400:30400"   # plain HTTP: only redirects to HTTPS
+      - "30401:30401"   # HTTPS
+    volumes:
+      - ./data:/data:ro        # a COPY of your Sage 50 company folders, read-only
+      - ./config:/config:rw    # tls/, totp.json, auth.log, companies.json

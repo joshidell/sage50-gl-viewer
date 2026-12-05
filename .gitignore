@@ -1,0 +1,17 @@
+# Never commit accounting data, secrets or local settings
+*.DAT
+*.dat
+*.DDF
+*.ddf
+.env
+.env.*
+!.env.example
+config/
+data/
+*.pem
+*token*
+*.secret
+.pwhash
+__pycache__/
+*.pyc
+.DS_Store
