@@ -1,6 +1,10 @@
-# sage-gl
+# sage50-gl-viewer
 
 A small, **read-only** web viewer for the General Ledger of a **Sage 50 (Peachtree)** company, written in Python with the standard library only. It reads the Btrieve data files directly from a *copy* of the company folder and shows a Trial Balance, Profit & Loss, Balance Sheet, journal Detail and Chart of Accounts, with Excel (.xlsx) export, light/dark mode and a phone-friendly layout. It is meant for looking up old books after a company has moved to other software, with no Sage license seat and no ODBC driver.
+
+## Why I built this
+
+We switched accounting software and had about fifteen years of accounting data sitting in Sage 50 that we couldn't open anymore. I still needed to look things up in the old books, so I built this.
 
 ## Disclaimer
 
